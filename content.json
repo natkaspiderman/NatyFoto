@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "brand": "Naty",
+    "title": "Naty — fotografie",
+    "description": "Portfolio fotografie: portréty, lidé, příroda a vlastní projekty.",
+    "email": "",
+    "instagram": "",
+    "copyright": "© {year} Naty"
+  },
+  "hero": {
+    "tag": "Portfolio  ·  Fotografie",
+    "title1": "Ahoj!",
+    "title2": "Tady",
+    "name": "Naty",
+    "lead": "Fotím portréty, lidi a místa. Baví mě světlo, emoce a okamžiky, které by jinak zmizely. Hledáte někoho, kdo je při focení v klidu, s citem a s nápady? Napište mi.",
+    "button": "Napište mi",
+    "photo": null
+  },
+  "sections": [
+    {
+      "id": "portfolio",
+      "type": "gallery",
+      "visible": true,
+      "label": "Portfolio",
+      "title": "Vybrané fotky",
+      "note": "",
+      "items": [
+        {
+          "title": "Ranní světlo",
+          "cat": "Portrét"
+        },
+        {
+          "title": "Kudrny",
+          "cat": "Portrét"
+        },
+        {
+          "title": "Barva",
+          "cat": "Abstrakt"
+        },
+        {
+          "title": "Pohled",
+          "cat": "Portrét"
+        },
+        {
+          "title": "Tanec",
+          "cat": "Lidé"
+        },
+        {
+          "title": "Skok",
+          "cat": "Lidé"
+        },
+        {
+          "title": "Stíny",
+          "cat": "Abstrakt"
+        },
+        {
+          "title": "Večer ve městě",
+          "cat": "Lidé"
+        },
+        {
+          "title": "Les po dešti",
+          "cat": "Příroda"
+        },
+        {
+          "title": "Cesta",
+          "cat": "Příroda"
+        }
+      ]
+    },
+    {
+      "id": "projekty",
+      "type": "projects",
+      "visible": true,
+      "label": "Projekty",
+      "title": "Vlastní projekty",
+      "note": "",
+      "items": [
+        {
+          "title": "Název projektu",
+          "date": "Podzim 2026",
+          "note": "",
+          "text": "Krátký popis: o čem projekt je, kde a jak fotky vznikly a co je na nich důležité.",
+          "tags": "Portrét, Denní světlo",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "id": "o-mne",
+      "type": "text",
+      "visible": true,
+      "label": "O mně",
+      "title": "Kdo stojí za foťákem",
+      "note": "",
+      "body": "Fotografii se věnuju, protože mě baví zachytit lidi takové, jací opravdu jsou. Fotím venku i v ateliéru, nejradši v měkkém světle.",
+      "photo": null
+    },
+    {
+      "id": "kontakt",
+      "type": "contact",
+      "visible": true,
+      "label": "Kontakt",
+      "title": "Pojďme fotit",
+      "note": "",
+      "text": "Portrét, focení pro značku, nebo jen dotaz? Napište mi."
+    }
+  ]
+}
